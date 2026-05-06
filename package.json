@@ -1,0 +1,11 @@
+{
+  "name": "hello-app",
+  "version": "1.0.0",
+  "description": "Prosta aplikacja Node.js Hello World",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build": "mkdir -p dist && cp app.js dist/app.js && echo 'Build zakończony! Plik skopiowany do dist/'"
+  },
+  "license": "MIT"
+}
